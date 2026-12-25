@@ -1,16 +1,16 @@
 # TuringTools
 
-\<p align="center">
+<p align="center">
 &#x20; \<strong>All-in-One Apple Device Management Toolkit\</strong>
-&#x20; \<br />
+&#x20; <br />
 &#x20; A comprehensive toolkit for managing, maintaining, and customizing Apple devices.
-\</p>
+</p>
 
-\<p align="center">
+<p align="center">
 &#x20; \<img src="[https://img.shields.io/badge/Platform-Windows%20%7C%20Linux-blue](https://img.shields.io/badge/Platform-Windows%20%7C%20Linux-blue)" alt="Platform" />
 &#x20; \<img src="[https://img.shields.io/badge/Device-iPhone%20%7C%20iPad-lightgrey](https://img.shields.io/badge/Device-iPhone%20%7C%20iPad-lightgrey)" alt="Devices" />
 &#x20; \<img src="[https://img.shields.io/badge/Status-In%20Development-orange](https://img.shields.io/badge/Status-In%20Development-orange)" alt="Status" />
-\</p>
+</p>
 
 ---
 
