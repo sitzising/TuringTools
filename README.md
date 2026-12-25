@@ -1,114 +1,141 @@
 # TuringTools
 
-\<p align="center">
-&#x20; \<strong>All-in-One Apple Device Management Toolkit\</strong>
-&#x20; \<br />
-&#x20; A comprehensive toolkit for managing, maintaining, and customizing Apple devices.
-\</p>
+<div align="center">
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/Platform-Windows%20%7C%20Linux-blue](https://img.shields.io/badge/Platform-Windows%20%7C%20Linux-blue)" alt="Platform" />
-&#x20; \<img src="[https://img.shields.io/badge/Device-iPhone%20%7C%20iPad-lightgrey](https://img.shields.io/badge/Device-iPhone%20%7C%20iPad-lightgrey)" alt="Devices" />
-&#x20; \<img src="[https://img.shields.io/badge/Status-In%20Development-orange](https://img.shields.io/badge/Status-In%20Development-orange)" alt="Status" />
-\</p>
+# TuringTools
+
+### All-in-One Apple Device Management Toolkit
+
+A powerful toolkit for managing, restoring, maintaining, and customizing Apple mobile devices.
+
+![Platform](https://img.shields.io/badge/Platform-Windows%20%7C%20Linux-blue)
+![Devices](https://img.shields.io/badge/Devices-iPhone%20%7C%20iPad-lightgrey)
+![Status](https://img.shields.io/badge/Status-In%20Development-orange)
+
+</div>
 
 ---
 
-## Introduction
+## Overview
 
-**TuringTools** is an all-in-one iOS device management toolkit designed for iPhone and iPad users, developers, and technical enthusiasts.
+**TuringTools** is a comprehensive Apple device management application designed for iPhone and iPad users, developers, and technical enthusiasts.
 
-Inspired by comprehensive Apple device management utilities, TuringTools brings essential device operations together in one convenient application.
+Inspired by popular iOS management utilities, TuringTools brings firmware management, device restoration, jailbreak utilities, system diagnostics, and advanced device operations into one unified interface.
 
-From firmware management and system restoration to jailbreak utilities and device diagnostics, TuringTools aims to simplify complex iOS maintenance workflows through an intuitive and modular interface.
+Our goal is to make Apple device management more accessible, efficient, and convenient.
 
 ## Features
 
 ### Device Management
+- Device detection and identification
+- Device model and hardware information
+- iOS version and build information
+- Device connection monitoring
+- System information management
 
-- Device identification and information
-- iPhone and iPad connectivity management
-- Device status monitoring
-- System and hardware information
-
-### Firmware Management
-
+### Firmware Center
 - IPSW firmware discovery and downloads
-- Firmware compatibility detection
+- Firmware compatibility checking
 - SHSH blob management
-- Firmware verification and inspection
+- Firmware information and verification
+- Supported firmware version detection
 
 ### Flashing & Downgrading
-
 - iOS firmware restoration
-- Supported iOS downgrade workflows
+- Compatible firmware downgrade workflows
 - Restore mode assistance
 - DFU mode assistance
-- Firmware installation management
+- Flashing process monitoring
 
-### Jailbreak Tools
-
-- Integrated jailbreak tool support
-- Exploit compatibility detection
+### Jailbreak Utilities
+- Third-party jailbreak tool integration
+- Device and firmware compatibility detection
+- Exploit compatibility information
 - Jailbreak environment preparation
-- Jailbreak status inspection
+- Jailbreak status detection
 
 ### System Recovery
-
-- Recovery mode utilities
-- DFU mode utilities
+- Recovery mode management
+- DFU mode guidance
 - Device recovery assistance
-- Restore troubleshooting
+- Restore error diagnostics
+- System troubleshooting
 
 ### Device Diagnostics
-
-- Device information analysis
+- Hardware and software information
 - System log inspection
 - Diagnostic report generation
-- Connection troubleshooting
+- USB connection troubleshooting
+- Device status analysis
+
+### Advanced Utilities
+- Apple device maintenance tools
+- Third-party tool integration
+- Modular utility management
+- Automated device workflows
 
 ## Supported Platforms
 
-| Platform | Support                  |
-| -------- | ------------------------ |
-| Windows  | Planned / In Development |
-| Linux    | Planned / In Development |
-| macOS    | Planned                  |
+| Platform | Availability |
+|---|---|
+| Windows | In Development |
+| Linux | In Development |
+| macOS | Planned |
 
 ## Supported Devices
 
 - iPhone
 - iPad
-- Other compatible Apple mobile devices
+- Compatible Apple mobile devices
 
-Actual functionality depends on device model, hardware generation, iOS version, and the compatibility of individual integrated tools.
+Feature availability depends on the device model, processor, iOS version, firmware signing status, and the compatibility of integrated tools.
 
-## Project Goals
+## Project Architecture
 
-TuringTools aims to provide:
+TuringTools is designed with a modular architecture.
 
-- A unified interface for Apple device management.
-- A modular architecture for integrating third-party utilities.
-- A convenient firmware discovery and management experience.
-- Clear compatibility information for different devices and iOS versions.
-- An extensible platform for future device maintenance features.
+Each functional module can be developed, maintained, and extended independently, making it easier to integrate new firmware utilities, jailbreak engines, diagnostic tools, and device management features.
+
+## Roadmap
+
+- [ ] Device detection and information management
+- [ ] Firmware Center
+- [ ] IPSW download management
+- [ ] SHSH blob management
+- [ ] DFU and Recovery mode utilities
+- [ ] Firmware restoration workflows
+- [ ] Supported iOS downgrade workflows
+- [ ] Jailbreak tool integration
+- [ ] Device diagnostics
+- [ ] Advanced device utilities
+- [ ] Cross-platform support
 
 ## Disclaimer
 
 TuringTools is an independent third-party project and is not affiliated with, endorsed by, or sponsored by Apple Inc.
 
-Some features may require additional third-party tools. Their availability and compatibility depend on the corresponding projects and device configurations.
+Some functionality relies on third-party open-source projects and external tools. Their respective licenses and terms apply.
 
-Users are responsible for ensuring they have authorization to access and modify their devices. Always back up important data before performing firmware restoration or other system-level operations.
+Firmware restoration, downgrading, and jailbreak compatibility vary depending on device hardware, iOS versions, firmware signing status, and available exploits.
+
+Always back up important data before performing system-level operations.
 
 ## License
 
-See the [LICENSE](LICENSE) file for licensing terms.
+This project is distributed under the license specified in the [LICENSE](LICENSE) file.
 
 ## Acknowledgements
 
-TuringTools may integrate or reference open-source projects and community-developed utilities. We appreciate the developers and contributors who make the Apple device development ecosystem possible.
+Special thanks to the open-source developers and communities contributing to the Apple device development ecosystem.
+
+TuringTools acknowledges the third-party projects and tools that make advanced device management possible.
 
 ---
 
-\<p align="center">   \<strong>TuringTools\</strong>   \<br />   Simplify Apple Device Management. \</p>
+<div align="center">
+
+**TuringTools**
+
+*Simplify Apple Device Management.*
+
+</div>
