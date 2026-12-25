@@ -1,19 +1,34 @@
 # TuringTools
 
-### 全方位 Apple 裝置管理工具
-### All-in-One Apple Device Management Toolkit
+### 圖靈助手 · 全方位 Apple 裝置管理工具
+### TuringTools · All-in-One Apple Device Management Toolkit
+
+<p align="center">
+  **由 TuringStudio 自主開發**
+  
+  **Independently Developed by TuringStudio**
+</p>
+
+<p align="center">
+  <strong>讓 Apple 裝置管理更簡單</strong><br/>
+  Simplify Apple Device Management.
+</p>
+
+---
+
+## 專案介紹 | Overview
 
 **繁體中文**
 
-TuringTools 是一款專為 iPhone、iPad 使用者、開發者及技術愛好者打造的 Apple 裝置管理工具。
+圖靈助手（TuringTools）是由 TuringStudio 自主開發的 Apple 裝置管理工具，專為 iPhone、iPad 使用者、開發者及技術愛好者打造。
 
-本專案致力於整合韌體管理、系統刷寫、iOS 降級、越獄工具、系統復原及裝置診斷等功能，提供統一、直覺且易於使用的裝置管理體驗。
+我們致力於整合 Apple 裝置管理、韌體下載、系統刷寫、iOS 降級、越獄工具、系統復原及裝置診斷等功能，提供統一、直覺且高效的裝置管理體驗。
 
 **English**
 
-TuringTools is a comprehensive Apple device management toolkit designed for iPhone and iPad users, developers, and technical enthusiasts.
+TuringTools is an Apple device management application independently developed by TuringStudio, designed for iPhone and iPad users, developers, and technical enthusiasts.
 
-The project brings together firmware management, system restoration, iOS downgrading, jailbreak utilities, system recovery, and device diagnostics into one unified and intuitive experience.
+Our goal is to integrate Apple device management, firmware downloads, system flashing, iOS downgrading, jailbreak utilities, system recovery, and device diagnostics into one unified, intuitive, and efficient platform.
 
 ---
 
@@ -23,53 +38,55 @@ The project brings together firmware management, system restoration, iOS downgra
 
 **繁體中文**
 - Apple 裝置自動偵測與識別
-- 裝置型號及硬體資訊查詢
+- iPhone、iPad 型號查詢
+- 硬體及處理器資訊
 - iOS 版本與 Build 資訊
 - 裝置連線狀態監控
-- 系統資訊管理
 - USB 裝置通訊
 
 **English**
-- Automatic Apple device detection and identification
-- Device model and hardware information
+- Automatic Apple device detection
+- iPhone and iPad model identification
+- Hardware and processor information
 - iOS version and build information
 - Device connection monitoring
-- System information management
 - USB device communication
 
 ### 2. 韌體中心 | Firmware Center
 
 **繁體中文**
 - IPSW 韌體搜尋與下載
-- 韌體版本相容性檢查
+- 韌體版本資訊查詢
+- 韌體相容性檢查
 - SHSH Blob 管理
-- 韌體資訊查詢與驗證
-- Apple 韌體簽署狀態查詢
-- 韌體資料管理
+- 韌體簽署狀態查詢
+- BuildManifest 資訊檢查
 
 **English**
 - IPSW firmware discovery and downloads
-- Firmware version compatibility checks
+- Firmware version information
+- Firmware compatibility checks
 - SHSH blob management
-- Firmware information and verification
-- Apple firmware signing status lookup
-- Firmware data management
+- Firmware signing status lookup
+- BuildManifest inspection
 
-### 3. 刷機與降級 | Flashing & Downgrading
+### 3. 刷機與降級 | Firmware Flashing & Downgrading
 
 **繁體中文**
 - iOS 韌體還原
-- 相容韌體降級流程
-- Recovery 模式輔助
+- 相容韌體降級研究
+- SHSH Blob 還原準備
 - DFU 模式輔助
+- Recovery 模式輔助
 - 刷機流程監控
 - 還原錯誤診斷
 
 **English**
 - iOS firmware restoration
-- Compatible firmware downgrade workflows
-- Recovery mode assistance
+- Compatible firmware downgrade research
+- SHSH blob restore preparation
 - DFU mode assistance
+- Recovery mode assistance
 - Flashing process monitoring
 - Restore error diagnostics
 
@@ -77,77 +94,77 @@ The project brings together firmware management, system restoration, iOS downgra
 
 **繁體中文**
 - 第三方越獄工具整合
-- 裝置與韌體相容性偵測
+- 裝置與系統版本相容性檢查
 - Exploit 漏洞相容性資訊
 - 越獄環境準備
 - 越獄狀態檢查
 - 越獄工具管理
 
 **English**
-- Third-party jailbreak tool integration
-- Device and firmware compatibility detection
+- Third-party jailbreak utility integration
+- Device and iOS compatibility checks
 - Exploit compatibility information
 - Jailbreak environment preparation
-- Jailbreak status detection
+- Jailbreak status inspection
 - Jailbreak utility management
 
 ### 5. 系統復原 | System Recovery
 
 **繁體中文**
-- Recovery 模式管理
 - DFU 模式操作指引
+- Recovery 模式管理
 - 裝置復原輔助
-- 系統還原錯誤診斷
-- 系統故障排除
-- 復原流程監控
+- 韌體還原流程
+- 系統故障診斷
+- 復原錯誤分析
 
 **English**
-- Recovery mode management
 - DFU mode guidance
+- Recovery mode management
 - Device recovery assistance
-- System restore error diagnostics
+- Firmware restoration workflows
 - System troubleshooting
-- Recovery process monitoring
+- Recovery error analysis
 
 ### 6. 裝置診斷 | Device Diagnostics
 
 **繁體中文**
-- 硬體與軟體資訊查詢
+- 裝置硬體與軟體資訊
 - 系統日誌檢查
-- 診斷報告產生
 - USB 連線故障排查
 - 裝置狀態分析
-- 系統問題診斷
+- 診斷報告
+- 系統問題分析
 
 **English**
-- Hardware and software information
+- Device hardware and software information
 - System log inspection
-- Diagnostic report generation
 - USB connection troubleshooting
 - Device status analysis
-- System issue diagnostics
+- Diagnostic reports
+- System issue analysis
 
 ### 7. 進階工具 | Advanced Utilities
 
 **繁體中文**
 - Apple 裝置維護工具
 - 第三方工具整合
-- 模組化工具管理
-- 自動化裝置操作流程
-- 進階系統管理功能
+- 模組化功能管理
+- 自動化操作流程
+- 進階裝置管理
 
 **English**
 - Apple device maintenance utilities
 - Third-party tool integration
-- Modular utility management
-- Automated device workflows
-- Advanced system management features
+- Modular feature management
+- Automated workflows
+- Advanced device management
 
 ---
 
 ## 支援平台 | Supported Platforms
 
-| 平台 Platform | 開發狀態 Status |
+| 平台 Platform | 狀態 Status |
 |---|---|
 | Windows | 開發中 / In Development |
 | Linux | 開發中 / In Development |
@@ -160,77 +177,77 @@ The project brings together firmware management, system restoration, iOS downgra
 - iPad
 - 其他相容的 Apple 行動裝置
 
-實際功能支援取決於裝置型號、處理器架構、iOS 版本、韌體簽署狀態及整合工具的相容性。
+實際功能支援取決於裝置型號、處理器架構、iOS 版本、韌體簽署狀態及相關工具相容性。
 
 **English**
 - iPhone
 - iPad
 - Other compatible Apple mobile devices
 
-Actual feature availability depends on device model, processor architecture, iOS version, firmware signing status, and the compatibility of integrated tools.
+Actual feature availability depends on device model, processor architecture, iOS version, firmware signing status, and tool compatibility.
 
 ---
 
-## 專案架構 | Project Architecture
+## 專案架構 | Architecture
 
 **繁體中文**
 
-TuringTools 採用模組化架構，讓各項功能能夠獨立開發、維護及擴充。
+TuringTools 採用模組化架構，各功能模組可以獨立開發、維護及擴充。
 
-透過統一的管理介面，整合不同的韌體工具、越獄工具、診斷元件及裝置管理功能，降低使用者在不同工具之間切換的需求。
+透過統一的操作介面，將裝置管理、韌體管理、系統復原及診斷功能整合在同一個平台，讓使用者無需頻繁切換不同工具。
 
 **English**
 
-TuringTools is designed with a modular architecture that allows individual components to be developed, maintained, and extended independently.
+TuringTools uses a modular architecture that allows individual components to be developed, maintained, and extended independently.
 
-Through a unified management interface, the project integrates firmware utilities, jailbreak tools, diagnostic components, and device management features to reduce the need to switch between multiple applications.
+Its unified interface brings device management, firmware management, system recovery, and diagnostic functionality together in one platform, reducing the need to switch between separate utilities.
 
 ### 設計理念 | Design Principles
 
-- 簡潔直覺的使用者介面 / Clean and intuitive user interface
-- 模組化功能架構 / Modular feature architecture
+- 簡潔直覺的操作介面 / Clean and intuitive interface
+- 模組化功能架構 / Modular architecture
 - 跨平台相容性 / Cross-platform compatibility
-- 自動化操作流程 / Automated workflows
 - 統一裝置管理 / Unified device management
+- 自動化操作流程 / Automated workflows
 - 可擴充工具整合 / Extensible tool integration
 
 ---
 
 ## 開發路線圖 | Roadmap
 
-以下項目為開發方向，實際完成狀態以專案程式碼及版本發布資訊為準。
+以下為專案開發方向，並不代表所有功能目前均已完成。
 
-The following items represent development goals. Actual implementation status should be verified against the source code and release notes.
+The following items represent development goals and do not imply that every feature is currently implemented.
 
-- [ ] 裝置偵測與資訊管理 / Device Detection & Information Management
+- [ ] 裝置偵測與識別 / Device Detection & Identification
+- [ ] 裝置資訊管理 / Device Information Management
 - [ ] 韌體中心 / Firmware Center
-- [ ] IPSW 韌體下載管理 / IPSW Download Management
+- [ ] IPSW 韌體下載 / IPSW Firmware Downloads
 - [ ] SHSH Blob 管理 / SHSH Blob Management
-- [ ] 韌體簽署狀態查詢 / Firmware Signing Status Lookup
-- [ ] DFU 與 Recovery 模式工具 / DFU & Recovery Mode Utilities
-- [ ] 韌體還原流程 / Firmware Restoration Workflows
+- [ ] BuildManifest 檢查 / BuildManifest Inspection
+- [ ] 韌體簽署狀態查詢 / Firmware Signing Status
+- [ ] DFU 與 Recovery 工具 / DFU & Recovery Utilities
+- [ ] 韌體還原 / Firmware Restoration
 - [ ] iOS 降級工具 / iOS Downgrade Utilities
 - [ ] 越獄工具整合 / Jailbreak Tool Integration
 - [ ] 裝置診斷 / Device Diagnostics
-- [ ] 進階裝置管理 / Advanced Device Management
-- [ ] 自動化操作流程 / Automated Device Workflows
+- [ ] 系統日誌分析 / System Log Analysis
+- [ ] 自動化操作流程 / Automated Workflows
 - [ ] 跨平台支援 / Cross-platform Support
 
 ---
 
-## 第三方工具 | Third-Party Tools
+## 開發團隊 | Development Team
 
-**繁體中文**
+**TuringStudio**
 
-TuringTools 可能整合不同的開源專案及第三方裝置管理工具，以擴展功能及相容性。
+TuringTools 是 TuringStudio 自主設計與開發的軟體產品。
 
-所有第三方工具均須遵守其各自的授權條款及使用規範。第三方專案的著作權及所有權仍歸其原作者或權利人所有。
+TuringStudio 負責本專案的產品設計、軟體開發、功能整合及後續維護。
 
-**English**
+TuringTools is independently designed and developed by TuringStudio.
 
-TuringTools may integrate open-source projects and third-party device management utilities to extend its functionality and compatibility.
-
-All third-party tools remain subject to their respective licenses and terms of use. Their original copyrights and ownership belong to their respective authors or rights holders.
+TuringStudio is responsible for the product design, software development, feature integration, and ongoing maintenance of this project.
 
 ---
 
@@ -238,13 +255,13 @@ All third-party tools remain subject to their respective licenses and terms of u
 
 **繁體中文**
 
-TuringTools 僅供合法的 Apple 裝置管理、系統維護、軟體開發及授權技術研究使用。
+TuringTools 用於合法的 Apple 裝置管理、系統維護、軟體開發及授權技術研究。
 
 使用者應：
 - 僅操作自己擁有或獲得授權管理的裝置。
 - 在進行韌體還原或系統修改前備份重要資料。
-- 遵守適用法律及第三方工具授權條款。
-- 尊重 Apple 裝置所有權驗證及安全機制。
+- 遵守適用法律及第三方軟體授權。
+- 尊重裝置所有權驗證及安全機制。
 - 僅在授權環境中進行安全測試。
 
 **English**
@@ -255,7 +272,7 @@ Users should:
 - Only operate devices they own or are authorized to manage.
 - Back up important data before firmware restoration or system modifications.
 - Follow applicable laws and third-party software licenses.
-- Respect Apple device ownership verification and security mechanisms.
+- Respect device ownership verification and security mechanisms.
 - Perform security testing only in authorized environments.
 
 ---
@@ -264,7 +281,7 @@ Users should:
 
 **繁體中文**
 
-TuringTools 是獨立的第三方專案，與 Apple Inc. 沒有任何隸屬、認可或贊助關係。
+TuringTools 是獨立的第三方軟體專案，與 Apple Inc. 沒有任何隸屬、認可或贊助關係。
 
 Apple、iPhone、iPad、iOS 及相關商標均屬於其各自權利人所有。
 
@@ -274,7 +291,7 @@ Apple、iPhone、iPad、iOS 及相關商標均屬於其各自權利人所有。
 
 **English**
 
-TuringTools is an independent third-party project and is not affiliated with, endorsed by, or sponsored by Apple Inc.
+TuringTools is an independent third-party software project and is not affiliated with, endorsed by, or sponsored by Apple Inc.
 
 Apple, iPhone, iPad, iOS, and related trademarks belong to their respective owners.
 
@@ -286,21 +303,9 @@ This project does not guarantee support for every device, firmware version, or w
 
 ## 授權 | License
 
-本專案目前的授權條款請參閱 [`LICENSE`](LICENSE) 文件。
+本專案的授權條款請參閱 [`LICENSE`](LICENSE) 文件。
 
 Please refer to the [`LICENSE`](LICENSE) file for the applicable licensing terms.
-
----
-
-## 致謝 | Acknowledgements
-
-**繁體中文**
-
-感謝所有參與 Apple 裝置管理、開源軟體開發及 iOS 技術研究的開發者與社群。
-
-**English**
-
-Special thanks to all developers and communities contributing to Apple device management, open-source software development, and iOS technical research.
 
 ---
 
@@ -308,8 +313,12 @@ Special thanks to all developers and communities contributing to Apple device ma
 
 # TuringTools
 
+### 圖靈助手
+
 **讓 Apple 裝置管理更簡單**
 
 **Simplify Apple Device Management.**
+
+**Developed by TuringStudio**
 
 </div>
