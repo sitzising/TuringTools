@@ -1,15 +1,19 @@
-# TuringTools · 图灵助手
+# TuringTools｜圖靈助手
 
 <p align="center">
-  <strong>All-in-One Apple Device Management Toolkit</strong>
+  **All-in-One Apple Device Management Toolkit**
   <br/>
-  跨平台 Apple 设备管理工具箱
+  跨平台 Apple 裝置管理工具
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Platform-Windows%20%7C%20Linux%20%7C%20macOS-2563EB?style=for-the-badge" alt="Platforms"/>
-  <img src="https://img.shields.io/badge/Developer-TuringStudio-7C3AED?style=for-the-badge" alt="Developer"/>
-  <img src="https://img.shields.io/badge/Language-Multilingual-0D9488?style=for-the-badge" alt="Language"/>
+  <img src="https://img.shields.io/badge/Windows-Supported-0078D4?style=for-the-badge&logo=windows" alt="Windows"/>
+  <img src="https://img.shields.io/badge/Linux-Supported-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux"/>
+  <img src="https://img.shields.io/badge/macOS-Supported-000000?style=for-the-badge&logo=apple" alt="macOS"/>
+</p>
+
+<p align="center">
+  Developed by <strong>TuringStudio</strong>
 </p>
 
 <p align="center">
@@ -19,168 +23,147 @@
 
 ---
 
-## 繁體中文
+# 繁體中文
 
-### 项目简介
+## 專案介紹
 
-**TuringTools（图灵助手）** 是由 **TuringStudio** 自主开发的跨平台 Apple 设备管理工具，致力于为用户提供统一、便捷的设备管理与维护体验。
+**TuringTools（圖靈助手）** 是由 **TuringStudio** 自主開發的跨平台 Apple 裝置管理工具，致力於提供整合、便利且高效的裝置管理與維護體驗。
 
-软件面向 iPhone、iPad 等 Apple 移动设备，整合设备信息查看、固件管理、系统维护、设备诊断及相关实用工具。
+支援 Windows、Linux 與 macOS，面向 iPhone、iPad 等 Apple 行動裝置，整合裝置資訊、韌體管理、系統維護、裝置診斷及多種實用工具。
 
-### 平台支持
+## 平台支援
 
-| 操作系统 | 支持状态 | 架构 |
-|---|---|---|
-| Windows | 支持 | x64 / ARM64（视构建版本而定） |
-| Linux | 支持 | x64 / ARM64（视发行版与构建版本而定） |
-| macOS | 支持 | Intel / Apple Silicon（视构建版本而定） |
-
-### 功能模块
-
-| 模块 | 功能说明 |
+| 作業系統 | 支援狀態 |
 |---|---|
-| 设备管理 | 设备识别、设备信息与连接状态查看 |
-| 固件中心 | iOS / iPadOS 固件信息与资源管理 |
-| 刷机与降级 | 系统恢复、固件刷写及相关操作 |
-| 越狱工具 | 越狱相关工具与环境管理 |
-| 系统恢复 | 恢复模式、DFU 模式及系统维护 |
-| 设备诊断 | 设备状态与故障信息辅助分析 |
-| 实用工具 | Apple 设备相关辅助功能 |
+| Windows | ✅ 支援 |
+| Linux | ✅ 支援 |
+| macOS | ✅ 支援 |
 
-> 注：具体功能以当前版本实际实现及设备兼容性为准，部分功能可能处于开发或实验阶段。
+## 功能特色
 
-### 技术与环境
+| 功能模組 | 功能說明 |
+|---|---|
+| 裝置管理 | 裝置識別、裝置資訊與連線狀態查看 |
+| 韌體中心 | iOS / iPadOS 韌體資訊與資源管理 |
+| 刷機與降級 | 韌體刷寫、系統還原及相關操作 |
+| 越獄工具 | 越獄相關工具與環境管理 |
+| 系統救援 | Recovery Mode、DFU Mode 與系統維護 |
+| 裝置診斷 | 裝置狀態檢查與故障資訊分析 |
+| 實用工具 | Apple 裝置相關輔助功能 |
 
-- **Windows**
-- **Linux**
-- **macOS**
-- 支持跨平台开发与部署
-- 面向 iPhone、iPad 等 Apple 设备
+> 部分功能可能處於開發或實驗階段，實際可用性以當前版本及裝置相容性為準。
 
-### 安装与运行
+## 安裝與使用
 
-请前往项目的 Releases 页面获取对应操作系统的版本。
+前往 GitHub Releases 頁面，下載對應作業系統的版本。
 
-[查看 Releases](../../releases)
+**[前往 Releases 下載](../../releases)**
 
-根据所使用的操作系统，选择相应的发行包：
+- **Windows**：下載 Windows 版本。
+- **Linux**：下載 Linux 版本，依照發行版需求設定執行環境。
+- **macOS**：下載 macOS 版本。
 
-- Windows：下载 Windows 对应版本。
-- Linux：下载 Linux 对应版本，并根据发行版配置运行环境。
-- macOS：下载 macOS 对应版本。
+## 專案資訊
 
-### 项目结构
+| 項目 | 說明 |
+|---|---|
+| 專案名稱 | TuringTools |
+| 中文名稱 | 圖靈助手 |
+| 開發團隊 | TuringStudio |
+| 支援平台 | Windows、Linux、macOS |
+| 裝置類型 | iPhone、iPad |
+| 專案類型 | Apple 裝置管理工具 |
 
-```text
-TuringTools/
-├── assets/          # 图标、图片及资源
-├── docs/            # 项目文档
-├── src/             # 核心源代码
-├── tools/           # 工具模块
-├── tests/           # 测试文件
-├── README.md        # 项目说明
-└── LICENSE          # 许可证
-```
-
-> 以上为建议展示结构，请根据仓库实际目录调整。
-
-### 开发团队
+## 開發團隊
 
 **TuringStudio**
 
-TuringTools 是 TuringStudio 自主开发的产品。
+TuringTools 是由 TuringStudio 自主設計與開發的軟體產品。
 
-### 免责声明
+## 免責聲明
 
-- TuringTools 是独立开发的第三方软件，与 Apple Inc. 没有隶属、授权或官方合作关系。
-- Apple、iPhone、iPad、iOS 和 macOS 等名称及商标归其各自权利人所有。
-- 用户应确保其操作符合当地法律法规及设备所有权相关要求。
-- 因不当操作、设备兼容性或第三方环境造成的问题，用户应自行评估相关风险。
+- TuringTools 為獨立開發的第三方軟體，與 Apple Inc. 並無隸屬、授權或官方合作關係。
+- Apple、iPhone、iPad、iOS 及 macOS 等名稱與商標均屬於其各自權利人。
+- 使用者應確保所有操作符合所在地法律法規及裝置所有權相關要求。
+- 使用者應自行評估韌體修改、系統維護及第三方工具所涉及的相容性與操作風險。
 
-### 许可证
+## 授權條款
 
-本项目使用仓库根目录 `LICENSE` 文件中声明的许可证。
+本專案依照儲存庫根目錄中的 `LICENSE` 檔案所載條款授權。
 
 ---
 
-## English
+# English
 
-### Introduction
+## Introduction
 
 **TuringTools** is a cross-platform Apple device management toolkit independently developed by **TuringStudio**.
 
-It aims to provide a unified and convenient experience for managing, maintaining, and diagnosing Apple mobile devices, including iPhone and iPad.
+Designed for iPhone and iPad users, it brings together device management, firmware resources, system maintenance, diagnostics, and various practical utilities in one application.
 
-### Platform Support
+## Platform Support
 
-| Operating System | Support | Architecture |
-|---|---|---|
-| Windows | Supported | x64 / ARM64 (build dependent) |
-| Linux | Supported | x64 / ARM64 (distribution and build dependent) |
-| macOS | Supported | Intel / Apple Silicon (build dependent) |
+| Operating System | Support Status |
+|---|---|
+| Windows | ✅ Supported |
+| Linux | ✅ Supported |
+| macOS | ✅ Supported |
 
-### Features
+## Features
 
 | Module | Description |
 |---|---|
 | Device Management | Device identification, information, and connection status |
-| Firmware Center | iOS / iPadOS firmware information and resource management |
+| Firmware Center | iOS / iPadOS firmware information and resources |
 | Flashing & Downgrading | Firmware flashing and system restoration |
 | Jailbreak Utilities | Jailbreak-related tools and environment management |
 | System Recovery | Recovery Mode, DFU Mode, and system maintenance |
-| Device Diagnostics | Device status and troubleshooting assistance |
+| Device Diagnostics | Device status inspection and troubleshooting |
 | Utilities | Additional Apple device utilities |
 
-> Note: Feature availability depends on the current release, device compatibility, and development status. Some features may be experimental or under development.
+> Some features may be experimental or under development. Availability depends on the current release and device compatibility.
 
-### Installation
+## Installation
 
-Visit the GitHub Releases page and download the package for your operating system.
+Visit the GitHub Releases page and download the appropriate package for your operating system.
 
-[View Releases](../../releases)
+**[Download from Releases](../../releases)**
 
-Available platforms:
+- **Windows** — Download the Windows version.
+- **Linux** — Download the Linux version and configure runtime dependencies if required.
+- **macOS** — Download the macOS version.
 
-- **Windows** — Download the Windows release.
-- **Linux** — Download the Linux release and configure runtime dependencies if required.
-- **macOS** — Download the macOS release.
+## Project Information
 
-### Project Structure
+| Item | Details |
+|---|---|
+| Project Name | TuringTools |
+| Developer | TuringStudio |
+| Supported Platforms | Windows, Linux, macOS |
+| Supported Devices | iPhone, iPad |
+| Category | Apple Device Management Toolkit |
 
-```text
-TuringTools/
-├── assets/          # Icons, images, and resources
-├── docs/            # Documentation
-├── src/             # Core source code
-├── tools/           # Utility modules
-├── tests/           # Test files
-├── README.md        # Project documentation
-└── LICENSE          # License
-```
-
-> This is a suggested layout. Adjust it to match the actual repository structure.
-
-### Developer
+## Developer
 
 **TuringStudio**
 
-TuringTools is an independently developed product by TuringStudio.
+TuringTools is an independently designed and developed software product by TuringStudio.
 
-### Disclaimer
+## Disclaimer
 
 - TuringTools is an independent third-party application and is not affiliated with, endorsed by, or sponsored by Apple Inc.
 - Apple, iPhone, iPad, iOS, and macOS are trademarks of their respective owners.
-- Users are responsible for ensuring that their operations comply with applicable laws and device ownership requirements.
-- Users should assess the risks associated with device compatibility, system modifications, and third-party environments.
+- Users are responsible for ensuring compliance with applicable laws and device ownership requirements.
+- Users should independently assess compatibility and operational risks associated with firmware modifications, system maintenance, and third-party utilities.
 
-### License
+## License
 
-This project is licensed under the terms specified in the `LICENSE` file located in the repository root.
+This project is licensed under the terms specified in the `LICENSE` file in the repository root.
 
 ---
 
 <p align="center">
-  <strong>TuringTools</strong>
+  **TuringTools**
   <br/>
-  Developed by TuringStudio
+  Developed by <strong>TuringStudio</strong>
 </p>
